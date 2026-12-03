@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bellruns · 낙서 노트 미리보기</title>
+<link rel="stylesheet" href="./home.css">
+</head>
+<body>
+<div class="notebook">
+  <header class="note-header">
+    <a class="note-logo" href="./">bellruns<span aria-hidden="true">☺</span></a>
+    <span class="old-home preview-badge">디자인 미리보기</span>
+  </header>
+  <main>
+    <div class="note-title">
+      <span class="eyebrow">오늘의 상상 노트 <span aria-hidden="true">✳</span> 미리보기</span>
+      <h1 id="question">딱 하나의 능력을 얻는다면,<br><span>뭘 고를래?</span></h1>
+      <p id="hint">마음 가는 쪽을 골라봐요.</p>
+    </div>
+    <form class="round" autocomplete="off" aria-labelledby="question" aria-describedby="hint">
+      <div class="choices" role="radiogroup" aria-label="능력 고르기">
+        <div class="choice">
+          <input type="radio" name="power" id="choice-a" aria-labelledby="label-a">
+          <label class="paper paper-a" for="choice-a">
+            <span class="tape" aria-hidden="true"></span>
+            <span class="number">생각 하나</span>
+            <span class="name" id="label-a">순간이동</span>
+            <span class="detail">가고 싶은 곳이라면<br>눈 깜짝할 사이에.</span>
+            <svg viewBox="0 0 112 100" aria-hidden="true"><path d="M12 78c29 11 62-5 64-20 3-18-34-13-35 9-1 22 57 17 61-30 2-18-6-25-9-30M85 24l8-17 13 12M12 31l11 5 5-14 4 14 13-4-9 11 10 8-13-2-7 10 1-13-14-2" /></svg>
+            <span class="choice-status"><span class="unpicked">○ 내 마음은 이쪽</span><span class="picked">✓ 나도 이거!</span></span>
+          </label>
+        </div>
+        <div class="choice">
+          <input type="radio" name="power" id="choice-b" aria-labelledby="label-b">
+          <label class="paper paper-b" for="choice-b">
+            <span class="tape" aria-hidden="true"></span>
+            <span class="number">생각 둘</span>
+            <span class="name" id="label-b">시간 멈추기</span>
+            <span class="detail">바쁜 날에도 나만의<br>10분을 만들 수 있다면.</span>
+            <svg viewBox="0 0 112 100" aria-hidden="true"><path d="M77 18c-25-11-50 4-53 33-4 27 17 44 42 37 26-7 38-38 22-58-10-14-32-15-46-9M59 34l-1 22 17 10M23 21l6-12M12 32l-9-4m88 53 9 10M96 68l12 3M92 10l10-7" /></svg>
+            <span class="choice-status"><span class="unpicked">○ 내 마음은 이쪽</span><span class="picked">✓ 나도 이거!</span></span>
+          </label>
+        </div>
+      </div>
+      <p class="sample-note">✎ 연습용 질문이에요. 선택은 실제 투표에 반영되지 않아요.</p>
+      <div class="next"><button class="primary" type="reset">다시 골라보기</button></div>
+    </form>
+  </main>
+  <footer>조금 다른 우리, 그래서 더 재밌는 이야기. <span aria-hidden="true">↝</span></footer>
+</div>
+</body>
+</html>
